@@ -1,0 +1,16 @@
+.red{
+    color:red;
+    font-size: 2em;
+}
+
+.desk{
+    font-size: 1em;
+    font-weight: 600;
+    margin-top: 40px;
+}
+.anchor{
+    cursor: pointer;
+    text-decoration: none;
+    color: blue;
+    margin-left: 10px;
+}

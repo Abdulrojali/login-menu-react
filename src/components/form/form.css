@@ -1,0 +1,23 @@
+.formMain{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+}
+
+.label{
+      margin-top: 50px;
+    font-size: 1.5em;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.input{
+  
+    width: 350px;
+    height: 35px;
+    padding: 0 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
